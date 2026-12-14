@@ -1,5 +1,7 @@
 # HyperLocks
 
+> **维护记录 · 2026-12-14：** 补档了 [HyperLocks 3.6.5 历史源码快照](https://github.com/hydphalen/HyperLocks/releases/tag/v3.6.5-archive)，包含 24 份 Java 源文件。此为旧版部分源码，不是当前版本。
+
 
 
 
